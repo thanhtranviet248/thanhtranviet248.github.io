@@ -4,262 +4,171 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Thanh Tran Viet</title>
-<meta name="claude:search" content="A personal portfolio website for a supply chain and data analyst, showing projects in demand forecasting, mathematical optimization, staff rostering and business intelligence. It has a stone and brick-red hero with a forecast chart illustration, a ruled ledger of GitHub projects with star bars, a skills section and GitHub and LinkedIn contact links. Similar to a developer portfolio or GitHub profile page.">
-<meta name="description" content="Thanh Tran Viet — supply chain analytics, demand forecasting and optimization projects.">
+<meta name="claude:search" content="A clean, light personal portfolio for a supply chain and data analyst. It shows basic profile information with a photo, a work experience timeline and a grid of project cards for forecasting, optimization and business intelligence work, with links to GitHub and LinkedIn. Similar to a simple resume or CV website.">
+<meta name="description" content="Thanh Tran Viet — supply chain and data analytics. Experience and projects.">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link href="https://fonts.googleapis.com/css2?family=Schibsted+Grotesk:wght@400;500;700;800&display=swap" rel="stylesheet">
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
 <style>
-:root{color-scheme:light dark;
---bg:light-dark(#e7e4df,#171513);--ink:light-dark(#141210,#ece8e2);--mute:light-dark(#5a554e,#a39d94);
---panel:light-dark(#ffffff,#221f1c);--rule:light-dark(#141210,#4a453f);--soft:light-dark(#d6d1c9,#34302b);
---brick:light-dark(#c8371e,#ec5a3e);--band:light-dark(#141210,#0e0c0b);--bandink:#ece8e2}
-:root[data-theme=light]{color-scheme:light}:root[data-theme=dark]{color-scheme:dark}
+:root{color-scheme:light;--bg:#ffffff;--alt:#f6f7f9;--ink:#111827;--mute:#4b5563;--line:#e5e7eb;--acc:#1d4ed8;--accbg:#eef2ff}
 *{box-sizing:border-box;min-width:0}
 html{scroll-padding-top:72px;scroll-behavior:smooth}
-body{margin:0;background:var(--bg);color:var(--ink);font:16.5px/1.55 "Schibsted Grotesk",system-ui,-apple-system,"Segoe UI",sans-serif;overflow-x:clip}
-a{color:inherit}
+body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.6 Inter,system-ui,-apple-system,"Segoe UI",sans-serif;overflow-x:clip}
+a{color:var(--acc)}
 img{max-width:100%;display:block}
-.band{padding-block:clamp(36px,5vw,72px);padding-left:max(5vw,16px,env(safe-area-inset-left,0px));padding-right:max(5vw,16px,env(safe-area-inset-right,0px))}
-.wrap{max-width:1240px;margin-inline:auto}
-h1,h2,h3{line-height:1.05;margin:0;font-weight:800}
-h1{font-size:clamp(40px,6vw,64px);letter-spacing:-.02em}
-h2{font-size:clamp(30px,4vw,44px);letter-spacing:-.015em}
-h3{font-size:20px;font-weight:700}
+h1,h2,h3{margin:0;line-height:1.2;color:var(--ink)}
+h1{font-size:clamp(32px,4.5vw,44px);font-weight:700}
+h2{font-size:clamp(26px,3vw,32px);font-weight:700;margin-bottom:28px}
+h3{font-size:18px;font-weight:600}
 p{margin:0}
-:focus-visible{outline:3px solid var(--brick);outline-offset:2px}
+.wrap{max-width:1040px;margin-inline:auto;padding-inline:max(24px,env(safe-area-inset-left,0px))}
+section{padding-block:clamp(48px,7vw,80px)}
+section.alt{background:var(--alt)}
+:focus-visible{outline:3px solid var(--acc);outline-offset:2px;border-radius:4px}
 
-/* nav */
-nav{position:sticky;top:0;z-index:5;background:var(--bg);border-bottom:2px solid var(--rule)}
-nav .wrap{display:flex;align-items:center;gap:20px;padding-block:10px}
-nav .me{font-weight:800;text-decoration:none;margin-right:auto;white-space:nowrap}
-nav .scroll{display:flex;gap:4px;overflow-x:auto}
-nav .scroll a{flex:none;text-decoration:none;padding:10px 12px;font-weight:500;border-radius:6px}
-nav .scroll a:hover{background:var(--soft)}
+nav{position:sticky;top:0;z-index:5;background:rgb(255 255 255/.95);border-bottom:1px solid var(--line)}
+nav .wrap{display:flex;align-items:center;gap:16px;height:60px}
+nav .me{font-weight:700;color:var(--ink);text-decoration:none;margin-right:auto;white-space:nowrap}
+nav .links{display:flex;gap:4px;overflow-x:auto}
+nav .links a{flex:none;color:var(--mute);text-decoration:none;font-weight:500;padding:10px 12px;border-radius:6px}
+nav .links a:hover{color:var(--ink);background:var(--alt)}
 
-/* hero */
-.hero .wrap{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1.15fr);gap:clamp(24px,4vw,56px);align-items:center}
-.who{display:flex;align-items:center;gap:16px;margin-bottom:28px}
-.who img{width:76px;height:76px;border-radius:50%;object-fit:cover;border:3px solid var(--panel)}
-.who span{color:var(--mute);font-weight:500}
-.lede{font-size:clamp(18px,2vw,21px);margin-top:20px;max-width:34ch}
-.lede b{color:var(--brick)}
-.cta{display:flex;flex-wrap:wrap;gap:12px;margin-top:28px}
-.btn{display:inline-flex;align-items:center;gap:8px;min-height:46px;padding:0 20px;border-radius:8px;font-weight:700;text-decoration:none;border:2px solid var(--ink)}
-.btn.main{background:var(--brick);border-color:var(--brick);color:#fff}
-.btn:hover{transform:translateY(-1px)}
+.intro{display:grid;grid-template-columns:200px minmax(0,1fr);gap:clamp(24px,5vw,56px);align-items:center}
+.intro img{width:200px;height:200px;border-radius:50%;object-fit:cover;border:1px solid var(--line)}
+.role{font-size:19px;color:var(--acc);font-weight:600;margin-top:8px}
+.bio{color:var(--mute);margin-top:16px;max-width:62ch;font-size:17px}
+.facts{display:flex;flex-wrap:wrap;gap:8px 24px;margin-top:20px;padding:0;list-style:none;color:var(--mute);font-size:15px}
+.facts b{color:var(--ink);font-weight:600}
+.btns{display:flex;flex-wrap:wrap;gap:10px;margin-top:24px}
+.btn{display:inline-flex;align-items:center;gap:8px;min-height:44px;padding:0 18px;border-radius:8px;font-weight:600;text-decoration:none;border:1px solid var(--line);color:var(--ink);background:#fff}
+.btn:hover{border-color:var(--ink)}
+.btn.pri{background:var(--acc);border-color:var(--acc);color:#fff}
 .btn svg{width:18px;height:18px;fill:currentColor}
-.figs{display:flex;gap:clamp(20px,4vw,44px);margin-top:36px;flex-wrap:wrap}
-.figs b{display:block;font-size:clamp(30px,4vw,40px);line-height:1;font-weight:800}
-.figs span{color:var(--mute);font-size:14px}
 
-.chart{background:var(--panel);border-radius:14px;padding:clamp(16px,2.4vw,26px);box-shadow:0 1px 0 var(--soft),0 24px 48px -28px rgb(0 0 0/.35)}
-.chart header{display:flex;justify-content:space-between;align-items:baseline;gap:12px;flex-wrap:wrap}
-.chart header b{font-size:17px}
-.chart header span{color:var(--mute);font-size:13px}
-#fc{width:100%;height:clamp(220px,28vw,320px);display:block;margin-top:10px}
-#fc text{font:500 13px "Schibsted Grotesk",sans-serif}
-.roster{display:grid;grid-template-columns:auto repeat(14,minmax(0,1fr));gap:3px;margin-top:16px;font-size:13px;align-items:center}
-.roster i{display:block;height:14px;border-radius:3px;background:var(--soft)}
-.roster i.m{background:var(--ink)}.roster i.e{background:var(--brick)}
-.roster em{font-style:normal;color:var(--mute);padding-right:8px}
-.note{font-size:13px;color:var(--mute);margin-top:12px}
+.xp{list-style:none;margin:0;padding:0;border-left:2px solid var(--line)}
+.xp li{position:relative;padding:0 0 32px 28px}
+.xp li:last-child{padding-bottom:0}
+.xp li::before{content:"";position:absolute;left:-7px;top:6px;width:12px;height:12px;border-radius:50%;background:var(--acc);border:2px solid var(--alt)}
+.xp .top{display:flex;justify-content:space-between;gap:4px 16px;flex-wrap:wrap}
+.xp .when{color:var(--mute);font-size:15px;white-space:nowrap}
+.xp .org{color:var(--mute);margin-top:2px}
+.xp ul{margin:10px 0 0;padding-left:20px;color:var(--mute)}
+.xp ul li{padding:0 0 4px}.xp ul li::before{display:none}
 
-/* about band */
-.dark{background:var(--band);color:var(--bandink)}
-.about .wrap{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1.6fr);gap:clamp(24px,5vw,72px)}
-.about p{font-size:clamp(17px,1.8vw,20px);max-width:60ch}
-.about p+p{margin-top:16px;color:#bdb6ac}
-.about .job{border-top:2px solid #4a453f;margin-top:28px;padding-top:18px;display:grid;grid-template-columns:auto minmax(0,1fr);gap:4px 20px}
-.about .job b{color:#ff7c62}
-
-/* projects ledger */
-.head{display:flex;justify-content:space-between;align-items:end;gap:16px;flex-wrap:wrap;margin-bottom:28px}
-.head p{color:var(--mute);max-width:46ch}
-.group{margin-top:40px}
-.group h3{display:flex;gap:12px;align-items:baseline;padding-bottom:10px;border-bottom:3px solid var(--rule)}
-.group h3 small{font-size:14px;color:var(--mute);font-weight:500}
-table{width:100%;border-collapse:collapse}
-th{text-align:left;font-size:13px;color:var(--mute);font-weight:500;padding:10px 12px 6px 0}
-td{padding:16px 16px 16px 0;border-bottom:1px solid var(--soft);vertical-align:top}
-td:first-child{width:38%}
-td a{font-weight:700;font-size:18px;text-decoration:none;line-height:1.25}
-td a:hover{color:var(--brick);text-decoration:underline}
-td .d{color:var(--mute);margin-top:4px;font-size:15px}
+.filters{display:flex;flex-wrap:wrap;gap:8px;margin:-8px 0 24px}
+.filters button{font:inherit;font-size:15px;min-height:40px;padding:0 16px;border-radius:20px;border:1px solid var(--line);background:#fff;color:var(--ink);cursor:pointer}
+.filters button[aria-pressed=true]{background:var(--ink);border-color:var(--ink);color:#fff}
+.cards{display:grid;grid-template-columns:repeat(auto-fill,minmax(min(100%,300px),1fr));gap:20px}
+.card{display:flex;flex-direction:column;gap:10px;padding:22px;border:1px solid var(--line);border-radius:12px;background:#fff;text-decoration:none;color:var(--ink);transition:border-color .15s,box-shadow .15s}
+.card:hover{border-color:#c7cdd6;box-shadow:0 6px 20px -10px rgb(17 24 39/.25)}
+.card .cat{font-size:13px;font-weight:600;color:var(--acc)}
+.card p{color:var(--mute);font-size:15px;flex:1}
 .tags{display:flex;flex-wrap:wrap;gap:6px}
-.tags span{font-size:13px;padding:3px 9px;border-radius:20px;background:var(--panel);border:1px solid var(--soft);white-space:nowrap}
-.stars{width:150px}
-.bar{display:flex;align-items:center;gap:8px;font-weight:700}
-.bar i{display:block;height:10px;background:var(--brick);border-radius:2px}
+.tags span{font-size:13px;padding:2px 10px;border-radius:20px;background:var(--accbg);color:#1e3a8a;white-space:nowrap}
+.card .meta{display:flex;justify-content:space-between;font-size:14px;color:var(--mute);border-top:1px solid var(--line);padding-top:12px}
 
-/* skills */
-.skills{background:var(--panel)}
-.grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,260px),1fr));gap:0;margin-top:32px;border-top:3px solid var(--rule)}
-.grid div{padding:22px 24px 22px 0;border-bottom:1px solid var(--soft)}
-.grid h3{margin-bottom:12px}
-.grid p{color:var(--mute)}
+.skills{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,280px),1fr));gap:20px}
+.skills div{background:#fff;border:1px solid var(--line);border-radius:12px;padding:20px}
+.skills p{color:var(--mute);font-size:15px;margin-top:6px}
 
-/* contact */
-.contact{background:var(--brick);color:#fff}
-.contact .wrap{display:flex;justify-content:space-between;align-items:center;gap:24px;flex-wrap:wrap}
-.contact h2{max-width:18ch}
-.contact .btn{border-color:#fff;color:#fff}
-.contact .btn.main{background:#fff;color:#c8371e}
-footer{background:var(--band);color:#a39d94;font-size:14px}
-footer .wrap{display:flex;justify-content:space-between;gap:16px;flex-wrap:wrap}
+footer{border-top:1px solid var(--line);padding-block:28px;color:var(--mute);font-size:14px}
+footer .wrap{display:flex;justify-content:space-between;gap:12px;flex-wrap:wrap}
+footer a{color:var(--mute)}
 
-@media(max-width:860px){.hero .wrap,.about .wrap{grid-template-columns:minmax(0,1fr)}}
-@media(max-width:600px){nav .me{display:none}table{font-size:13px}.stack thead{display:none}.stack tr{display:grid;padding-block:10px;border-bottom:1px solid var(--soft)}.stack td{display:flow-root;border:0;padding:3px 0;width:auto}.stack td:first-child{padding-bottom:8px}.stack td.stars::before{content:"Stars";color:var(--mute);margin-right:10px;float:left}}
-@media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}.btn:hover{transform:none}}
+@media(max-width:640px){.intro{grid-template-columns:minmax(0,1fr)}.intro img{width:120px;height:120px}nav .me{display:none}}
+@media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}.card{transition:none}}
 </style>
 </head>
 <body>
 
-<nav><div class="wrap band" style="padding-block:10px">
+<nav><div class="wrap">
   <a class="me" href="#top">Thanh Tran Viet</a>
-  <div class="scroll">
-    <a href="#about">About</a><a href="#projects">Projects</a><a href="#skills">Skills</a><a href="#contact">Contact</a>
-  </div>
+  <div class="links"><a href="#about">About</a><a href="#experience">Experience</a><a href="#projects">Projects</a><a href="#skills">Skills</a></div>
 </div></nav>
 
-<header class="band hero" id="top"><div class="wrap">
+<section id="top"><div class="wrap intro" id="about">
+  <img src="avatar.jpg" alt="Portrait of Thanh Tran Viet" width="200" height="200">
   <div>
-    <div class="who">
-      <img src="avatar.jpg" alt="Thanh Tran Viet" width="76" height="76">
-      <span>Supply chain &amp; data analytics</span>
-    </div>
-    <h1>Hi, I'm Thanh. I'm learning to solve supply chain problems with data.</h1>
-    <p class="lede">I mostly work on <b>forecasting</b>, scheduling and dashboards, and share what I build here.</p>
-    <div class="cta">
-      <a class="btn main" href="#projects">See projects</a>
+    <h1>Thanh Tran Viet</h1>
+    <p class="role">Supply Chain &amp; Data Analyst</p>
+    <p class="bio">I'm interested in supply chain and data analytics. Most of my projects are about forecasting demand, planning staff shifts and allocating materials, usually with Python, Excel or Power BI. I'm still learning, and this page keeps track of what I've worked on.</p>
+    <ul class="facts">
+      <li><b>Focus:</b> demand forecasting, optimization, BI dashboards</li>
+    </ul>
+    <div class="btns">
+      <a class="btn pri" href="https://www.linkedin.com/in/thanhtranviet248/"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M20.45 20.45h-3.56v-5.57c0-1.33-.02-3.04-1.85-3.04-1.85 0-2.14 1.45-2.14 2.94v5.67H9.35V9h3.41v1.56h.05c.48-.9 1.64-1.85 3.37-1.85 3.6 0 4.27 2.37 4.27 5.46v6.28ZM5.34 7.43a2.06 2.06 0 1 1 0-4.13 2.06 2.06 0 0 1 0 4.13ZM7.12 20.45H3.56V9h3.56v11.45ZM22.22 0H1.77C.79 0 0 .77 0 1.73v20.54C0 23.23.79 24 1.77 24h20.45c.98 0 1.78-.77 1.78-1.73V1.73C24 .77 23.2 0 22.22 0Z"/></svg>LinkedIn</a>
       <a class="btn" href="https://github.com/thanhtranviet248"><svg viewBox="0 0 16 16" aria-hidden="true"><path d="M8 0C3.58 0 0 3.58 0 8c0 3.54 2.29 6.53 5.47 7.59.4.07.55-.17.55-.38v-1.33c-2.23.48-2.7-1.07-2.7-1.07-.36-.92-.89-1.17-.89-1.17-.73-.5.06-.49.06-.49.8.06 1.23.83 1.23.83.72 1.23 1.88.87 2.34.66.07-.52.28-.87.51-1.07-1.78-.2-3.65-.89-3.65-3.95 0-.87.31-1.59.82-2.15-.08-.2-.36-1.02.08-2.12 0 0 .67-.21 2.2.82a7.6 7.6 0 0 1 4 0c1.53-1.04 2.2-.82 2.2-.82.44 1.1.16 1.92.08 2.12.51.56.82 1.27.82 2.15 0 3.07-1.87 3.75-3.65 3.95.29.25.54.73.54 1.48v2.2c0 .21.15.46.55.38A8.01 8.01 0 0 0 16 8c0-4.42-3.58-8-8-8Z"/></svg>GitHub</a>
-      <a class="btn" href="https://www.linkedin.com/in/thanhtranviet248/"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M20.45 20.45h-3.56v-5.57c0-1.33-.02-3.04-1.85-3.04-1.85 0-2.14 1.45-2.14 2.94v5.67H9.35V9h3.41v1.56h.05c.48-.9 1.64-1.85 3.37-1.85 3.6 0 4.27 2.37 4.27 5.46v6.28ZM5.34 7.43a2.06 2.06 0 1 1 0-4.13 2.06 2.06 0 0 1 0 4.13ZM7.12 20.45H3.56V9h3.56v11.45ZM22.22 0H1.77C.79 0 0 .77 0 1.73v20.54C0 23.23.79 24 1.77 24h20.45c.98 0 1.78-.77 1.78-1.73V1.73C24 .77 23.2 0 22.22 0Z"/></svg>LinkedIn</a>
-    </div>
-    <div class="figs">
-      <div><b>10</b><span>public repos</span></div>
-      <div><b>38</b><span>stars earned</span></div>
-      <div><b>92</b><span>followers</span></div>
-    </div>
-  </div>
-
-  <figure class="chart" style="margin:0" aria-label="Illustration of a demand forecast and a staff roster">
-    <header><b>Daily demand: history and forecast</b><span>P10–P90 band</span></header>
-    <svg id="fc" role="img" aria-label="Line chart: actual demand followed by a forecast with an uncertainty band"></svg>
-    <div class="roster" id="roster"></div>
-    <p class="note">Illustration with synthetic data. Black = morning shift, red = evening shift.</p>
-  </figure>
-</div></header>
-
-<section class="band dark about" id="about"><div class="wrap">
-  <h2>About me</h2>
-  <div>
-    <p>I'm interested in supply chain and data analytics. Most of my projects are about forecasting demand, planning staff shifts and allocating materials, usually in Python, Excel or Power BI.</p>
-    <p>I'm still learning, and this page is where I keep track of what I've tried, from optimization models to a small LLM-based forecasting prototype.</p>
-    <div class="job">
-      <b>Business Analyst</b><span>adidas Vietnam, Franchise team · 6 months. Built a VBA tool that imports POS sell-in/sell-out data, reshapes it, refreshes the sales dashboard and emails stakeholders.</span>
     </div>
   </div>
 </div></section>
 
-<section class="band" id="projects"><div class="wrap">
-  <div class="head">
-    <h2>Projects</h2>
-    <p>Code for all of these is on GitHub. Bars show stars per repository.</p>
-  </div>
-  <div id="ledger"></div>
+<section class="alt" id="experience"><div class="wrap">
+  <h2>Experience</h2>
+  <ul class="xp" id="xp"></ul>
 </div></section>
 
-<section class="band skills" id="skills"><div class="wrap">
+<section id="projects"><div class="wrap">
+  <h2>Projects</h2>
+  <div class="filters" id="filters" role="group" aria-label="Filter projects"></div>
+  <div class="cards" id="cards"></div>
+</div></section>
+
+<section class="alt" id="skills"><div class="wrap">
   <h2>Skills</h2>
-  <div class="grid" id="skillgrid"></div>
+  <div class="skills" id="sk"></div>
 </div></section>
 
-<section class="band contact" id="contact"><div class="wrap">
-  <h2>Thanks for stopping by. Feel free to say hi.</h2>
-  <div class="cta" style="margin:0">
-    <a class="btn main" href="https://www.linkedin.com/in/thanhtranviet248/">Connect on LinkedIn</a>
-    <a class="btn" href="https://github.com/thanhtranviet248">GitHub</a>
-  </div>
-</div></section>
-
-<footer class="band" style="padding-block:24px"><div class="wrap">
+<footer><div class="wrap">
   <span>© 2026 Thanh Tran Viet</span>
-  <a href="#top">Back to top</a>
+  <span><a href="https://www.linkedin.com/in/thanhtranviet248/">LinkedIn</a> · <a href="https://github.com/thanhtranviet248">GitHub</a></span>
 </div></footer>
 
 <script>
 {
+/* Experience: newest first. Add entries here. */
+const xp=[
+ {t:'Business Analyst, Franchise team',o:'adidas Vietnam',w:'6 months',b:[
+  'Built an Excel VBA tool that imports sell-in and sell-out data from the POS system and reshapes it into the reporting format.',
+  'Automated the refresh of the sales performance dashboard and the update emails to stakeholders.']}
+];
+document.getElementById('xp').innerHTML=xp.map(e=>`<li>
+ <div class="top"><h3>${e.t}</h3><span class="when">${e.w}</span></div>
+ <p class="org">${e.o}</p>
+ <ul>${e.b.map(x=>`<li>${x}</li>`).join('')}</ul></li>`).join('');
+
 const U='https://github.com/thanhtranviet248/';
-const groups=[
- {t:'Optimization',s:'scheduling and allocation with solvers',p:[
-  {n:'Day-shift zone staff rostering',r:'day_shift_zone_staff_rostering',d:'Monthly staff-to-zone rostering: meets shift demand, balances zone loads and follows a rotation rule. Excel in/out, built-in validation, IIS diagnosis.',k:['OR-Tools CP-SAT','Python','Excel'],s:10},
-  {n:'Material bins allocation & consolidation',r:'material_bins_allocation_and_consolidation',d:'Bin allocation and fragment consolidation for production orders, solved as per-item lexicographic MILPs.',k:['MILP','PuLP','HiGHS'],s:6},
-  {n:'Weekly 3-shift staff assignment',r:'day_shift_staff_assignment',d:'Factory roster for 20 workers: exact shift demand, max 1 shift/day, at least 2 days off a week, no evening-to-morning back-to-back.',k:['MILP','Gurobi','Jupyter'],s:4}]},
- {t:'Forecasting & AI',s:'from statistical models to LLM agents',p:[
-  {n:'LLM multi-agent demand forecasting',r:'LLM-Enabled-Multi-Agent-System-For-Demand-Forecasting-Automation',d:'Six agents in a LangGraph workflow turn a plain-language request into SQL, analysis, features, models and evaluation, with human approval at each step.',k:['LangGraph','Gemini','PostgreSQL','XGBoost','LightGBM','FastAPI'],s:1},
-  {n:'Revenue & COGS forecasting',r:'vintelligence2026_revenue_cogs_forecasting',d:'Daily forecasts over a 548-day horizon comparing 17 models (time series, ML, hybrid, ensemble) with rolling-origin validation and an interactive HTML report.',k:['Time series','ML','Ensembles'],s:1}]},
- {t:'BI & automation',s:'tools the business uses every day',p:[
-  {n:'E-commerce management dashboard',r:'vintelligence2026_ai_agent_powerbi_dashboard',d:'Seven pages on sales, customers, inventory, shipment, returns and satisfaction, built on 10 years of order data.',k:['Power BI','DAX'],s:4},
-  {n:'adidas data processing macro',r:'adidas-data-processing-automation-macro',d:'Imports POS sales data, formats it, refreshes dashboard queries and emails updates to stakeholders.',k:['Excel VBA','Power Query'],s:3}]},
- {t:'Learning notes',s:'courses and books, implemented in code',p:[
-  {n:'Nicolas Vandeput supply chain books',r:'nicolas_vandeput_books',d:'Notes, summaries and Python implementations from Vandeput\'s books on forecasting and inventory.',k:['Python','Inventory','Forecasting'],s:5},
-  {n:'Mathematics for ML & Data Science',r:'mathematics_for_machine_learning_and_data_science_specialization',d:'DeepLearning.AI specialization: linear algebra, calculus, probability & statistics.',k:['NumPy','SciPy','JAX'],s:2},
-  {n:'Expressway to Data Science: Python',r:'Expressway-to-Data-Science-Python-Programming-Specialization',d:'University of Colorado Boulder specialization labs and assignments.',k:['Python','pandas'],s:2}]}
+const P=[
+ {c:'Optimization',n:'Zone staff rostering',r:'day_shift_zone_staff_rostering',d:'Monthly staff-to-zone roster that meets shift demand, balances zone loads and follows a rotation rule. Excel in and out, with validation.',k:['OR-Tools CP-SAT','Python'],s:10},
+ {c:'Optimization',n:'Material bins allocation',r:'material_bins_allocation_and_consolidation',d:'Bin allocation and fragment consolidation for production orders, solved as lexicographic MILPs.',k:['PuLP','HiGHS'],s:6},
+ {c:'Optimization',n:'Weekly 3-shift staff assignment',r:'day_shift_staff_assignment',d:'Factory roster for 20 workers with exact shift demand, days off and no evening-to-morning shifts.',k:['Gurobi','MILP'],s:4},
+ {c:'Forecasting',n:'LLM multi-agent demand forecasting',r:'LLM-Enabled-Multi-Agent-System-For-Demand-Forecasting-Automation',d:'Six agents turn a plain-language request into SQL, analysis, features, models and evaluation, with human approval at each step.',k:['LangGraph','Gemini','PostgreSQL'],s:1},
+ {c:'Forecasting',n:'Revenue & COGS forecasting',r:'vintelligence2026_revenue_cogs_forecasting',d:'Daily forecasts over a 548-day horizon comparing 17 models with rolling-origin validation.',k:['Time series','ML'],s:1},
+ {c:'BI & Automation',n:'E-commerce management dashboard',r:'vintelligence2026_ai_agent_powerbi_dashboard',d:'Seven pages on sales, customers, inventory, shipment, returns and satisfaction from 10 years of orders.',k:['Power BI'],s:4},
+ {c:'BI & Automation',n:'adidas data processing macro',r:'adidas-data-processing-automation-macro',d:'Imports POS sales data, formats it, refreshes dashboard queries and emails stakeholders.',k:['Excel VBA'],s:3},
+ {c:'Learning',n:'Nicolas Vandeput supply chain books',r:'nicolas_vandeput_books',d:'Notes and Python implementations from Vandeput\'s books on forecasting and inventory.',k:['Python'],s:5},
+ {c:'Learning',n:'Mathematics for ML & Data Science',r:'mathematics_for_machine_learning_and_data_science_specialization',d:'DeepLearning.AI specialization: linear algebra, calculus, probability and statistics.',k:['NumPy','SciPy'],s:2},
+ {c:'Learning',n:'Expressway to Data Science: Python',r:'Expressway-to-Data-Science-Python-Programming-Specialization',d:'University of Colorado Boulder specialization labs and assignments.',k:['Python'],s:2}
 ];
-const max=10;
-document.getElementById('ledger').innerHTML=groups.map(g=>`
- <div class="group"><h3>${g.t}<small>${g.s}</small></h3>
- <table class="stack"><thead><tr><th>Project</th><th>Stack</th><th>Stars</th></tr></thead><tbody>
- ${g.p.map(p=>`<tr><td><a href="${U+p.r}">${p.n}</a><p class="d">${p.d}</p></td>
-  <td><div class="tags">${p.k.map(k=>`<span>${k}</span>`).join('')}</div></td>
-  <td class="stars"><div class="bar"><i style="width:${Math.max(6,p.s/max*100)}px"></i>${p.s}</div></td></tr>`).join('')}
- </tbody></table></div>`).join('');
-
-const skills=[
- ['Optimization','MILP, constraint programming, lexicographic objectives, infeasibility (IIS) diagnosis · Gurobi, PuLP, HiGHS, OR-Tools CP-SAT'],
- ['Forecasting & ML','Time series, gradient boosting, quantile models, rolling-origin validation, ensembles · XGBoost, LightGBM'],
- ['LLM & data engineering','Multi-agent workflows, human-in-the-loop review · LangGraph, Google Gemini, PostgreSQL, FastAPI'],
- ['Python & math','pandas, NumPy, SciPy, JAX, Jupyter · linear algebra, calculus, probability & statistics'],
- ['BI & reporting','Power BI dashboards for sales, inventory and operations · interactive HTML reports'],
- ['Excel automation','VBA macros, Power Query refresh, automated stakeholder emails']
-];
-document.getElementById('skillgrid').innerHTML=skills.map(s=>`<div><h3>${s[0]}</h3><p>${s[1]}</p></div>`).join('');
-
-/* roster illustration */
-const names=['An','Binh','Chi','Dung'];
-let seed=7;const rnd=()=>(seed=(seed*9301+49297)%233280)/233280;
-document.getElementById('roster').innerHTML=names.map(n=>`<em>${n}</em>`+Array.from({length:14},()=>{const r=rnd();return `<i class="${r<.4?'m':r<.75?'e':''}"></i>`}).join('')).join('');
-
-/* forecast chart */
-const svg=document.getElementById('fc');
-seed=3;
-const N=84,H=60,vals=Array.from({length:N},(_,i)=>100+i*.35+18*Math.sin(i/7*2*Math.PI)+8*Math.sin(i/30)+(rnd()-.5)*22);
-function draw(){
- const w=svg.clientWidth,h=svg.clientHeight;if(!w)return;
- const pl=8,pr=8,pt=24,pb=26,lo=50,hi=175;
- const x=i=>pl+i/(N-1)*(w-pl-pr),y=v=>pt+(hi-v)/(hi-lo)*(h-pt-pb);
- const line=(a,f)=>a.map((v,i)=>`${i?'L':'M'}${x(f(i)).toFixed(1)},${y(v).toFixed(1)}`).join('');
- const fi=[];for(let i=H-1;i<N;i++)fi.push(i);
- const mid=fi.map(i=>100+i*.35+18*Math.sin(i/7*2*Math.PI)+8*Math.sin(i/30));
- const sp=fi.map((i,k)=>4+k*.55);
- const up=mid.map((v,k)=>v+sp[k]),dn=mid.map((v,k)=>v-sp[k]);
- const band=line(up,k=>fi[k])+dn.slice().reverse().map((v,k)=>`L${x(fi[fi.length-1-k]).toFixed(1)},${y(v).toFixed(1)}`).join('')+'Z';
- const xd=x(H-1);
- svg.innerHTML=`
-  <line x1="${pl}" x2="${w-pr}" y1="${h-pb}" y2="${h-pb}" stroke="var(--soft)" stroke-width="2"/>
-  <rect x="${xd}" y="${pt-18}" width="${w-pr-xd}" height="${h-pb-pt+18}" fill="var(--brick)" opacity=".07"/>
-  <path d="${band}" fill="var(--brick)" opacity=".22"/>
-  <path d="${line(vals.slice(0,H),i=>i)}" fill="none" stroke="var(--ink)" stroke-width="2" stroke-linejoin="round"/>
-  <path d="${line(vals.slice(H),i=>i+H)}" fill="none" stroke="var(--ink)" stroke-width="1.4" stroke-dasharray="2 4" opacity=".55"/>
-  <path d="${line(mid,k=>fi[k])}" fill="none" stroke="var(--brick)" stroke-width="2.6"/>
-  <line x1="${xd}" x2="${xd}" y1="${pt-18}" y2="${h-pb}" stroke="var(--ink)" stroke-width="1.5"/>
-  <text x="${xd-8}" y="${pt-4}" text-anchor="end" fill="var(--mute)">History</text>
-  <text x="${xd+8}" y="${pt-4}" fill="var(--brick)">Forecast</text>
-  <text x="${pl}" y="${h-6}" fill="var(--mute)">12 weeks ago</text>
-  <text x="${xd}" y="${h-6}" text-anchor="middle" fill="var(--mute)">Today</text>
-  <text x="${w-pr}" y="${h-6}" text-anchor="end" fill="var(--mute)">+3 weeks</text>`;
+const cats=['All',...new Set(P.map(p=>p.c))];
+const F=document.getElementById('filters'),C=document.getElementById('cards');
+function show(cat){
+ F.querySelectorAll('button').forEach(b=>b.setAttribute('aria-pressed',b.dataset.c===cat));
+ C.innerHTML=P.filter(p=>cat==='All'||p.c===cat).map(p=>`<a class="card" href="${U+p.r}">
+  <span class="cat">${p.c}</span><h3>${p.n}</h3><p>${p.d}</p>
+  <div class="tags">${p.k.map(k=>`<span>${k}</span>`).join('')}</div>
+  <div class="meta"><span>View on GitHub</span><span>★ ${p.s}</span></div></a>`).join('');
 }
-const ro=new ResizeObserver(draw);ro.observe(svg);
+F.innerHTML=cats.map(c=>`<button type="button" id="f-${c.replace(/\W+/g,'')}" data-c="${c}">${c}</button>`).join('');
+F.addEventListener('click',e=>{const b=e.target.closest('button');if(b)show(b.dataset.c)});
+show('All');
+
+const S=[
+ ['Optimization','MILP, constraint programming · Gurobi, PuLP, HiGHS, OR-Tools'],
+ ['Forecasting & ML','Time series, XGBoost, LightGBM, rolling-origin validation'],
+ ['Data & tools','Python, pandas, NumPy, SQL / PostgreSQL, LangGraph'],
+ ['BI & Excel','Power BI, Excel VBA, Power Query']
+];
+document.getElementById('sk').innerHTML=S.map(s=>`<div><h3>${s[0]}</h3><p>${s[1]}</p></div>`).join('');
 }
 </script>
 </body>

@@ -67,9 +67,9 @@ section:not(.alt) .xp li::before{border-color:var(--bg)}
 .tags span{font-size:13px;padding:2px 10px;border-radius:20px;background:var(--accbg);color:#1e3a8a;white-space:nowrap}
 .card .meta{display:flex;justify-content:space-between;font-size:14px;color:var(--mute);border-top:1px solid var(--line);padding-top:12px}
 
-.skills{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,280px),1fr));gap:20px}
-.skills div{background:var(--alt);border:1px solid var(--line);border-radius:12px;padding:20px}
-.skills p{color:var(--mute);font-size:15px;margin-top:6px}
+.skills{margin:0;padding-left:20px;color:var(--mute);max-width:75ch}
+.skills li{padding-bottom:6px}
+.skills b{color:var(--ink);font-weight:600}
 
 footer{border-top:1px solid var(--line);padding-block:28px;color:var(--mute);font-size:14px}
 footer .wrap{display:flex;justify-content:space-between;gap:12px;flex-wrap:wrap}
@@ -117,8 +117,8 @@ footer a{color:var(--mute)}
 </div></section>
 
 <section id="skills"><div class="wrap">
-  <h2>Skills</h2>
-  <div class="skills" id="sk"></div>
+  <h2>Skills &amp; Languages</h2>
+  <ul class="skills" id="sk"></ul>
 </div></section>
 
 <footer><div class="wrap">
@@ -198,13 +198,15 @@ F.addEventListener('click',e=>{const b=e.target.closest('button');if(b)show(b.da
 show('All');
 
 const S=[
- ['Supply Chain Planning','Demand, capacity and inventory planning; S&OP · CPIM, SAP'],
- ['Optimization','MILP, constraint programming · Gurobi, PuLP, HiGHS, OR-Tools'],
- ['Forecasting & ML','Time series, XGBoost, LightGBM, rolling-origin validation'],
- ['Data & Tools','Python, pandas, NumPy, SQL / PostgreSQL, LangGraph'],
- ['BI & Excel','Power BI, MicroStrategy, Excel VBA, Power Query']
+ ['Modelling','Python, Excel'],
+ ['ETL','SQL'],
+ ['Automation','VBA, Power Automate'],
+ ['Visualization','Power BI, Qlik, Superset'],
+ ['Enterprise Systems','SAP ERP, SAP IBP'],
+ ['Office','Microsoft Office Suite (proficient; IC3 Digital Literacy Certified)'],
+ ['Languages','Vietnamese (native); English (proficient; IELTS 7.0, VPET 67); German (beginner; A1)']
 ];
-document.getElementById('sk').innerHTML=S.map(s=>`<div><h3>${s[0]}</h3><p>${s[1]}</p></div>`).join('');
+document.getElementById('sk').innerHTML=S.map(x=>`<li><b>${x[0]}:</b> ${x[1]}</li>`).join('');
 }
 </script>
 </body>
